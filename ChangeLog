@@ -1,3 +1,7 @@
+0.07
+----
+* Update wordlist, specially fixes wrong words with: https://github.com/kartikm/gu-wordlist/commit/cae627710af73cdf64d1be1a0032ba28785f9bbb
+
 0.06
 ----
 * Updated wordlist.
