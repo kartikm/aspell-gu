@@ -10,7 +10,7 @@ author:
   maintainer true
 copyright GPLv3
 url https://github.com/kartikm/aspell-gu
-version 0.06
+version 0.07
 complete false
 accurate true
 alias gu gujarati
